@@ -6,5 +6,5 @@ Nowadays the most advance solar charge controller available in the market is Max
 
 ***
 
-##Charge Control Block Diagram
+## Charge Control Block Diagram
 ![](https://github.com/JoshSilver8/MPPT-Charge-Controller/blob/master/Photos/MPPT%20Charge%20Controller%20Block%20Diagram.png)
